@@ -1,0 +1,20 @@
+# Excluded files for commit
+update-wf.js
+fix-code-node.js
+fix-code-node2.js
+flip-if.js
+trigger-run.js
+fail.txt
+check-if.js
+inspect-workflow.js
+
+# Temporary image files
+docs/images/_redzone.png
+docs/images/err_zone.png
+docs/images/if-false-branch-check.png
+docs/images/notion-result-check.png
+docs/images/run_check.png
+
+# Other temp files
+_tmp_state.png
+할일정리.md
