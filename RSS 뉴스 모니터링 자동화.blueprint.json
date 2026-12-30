@@ -376,7 +376,7 @@
                                     },
                                     "parameters": {
                                         "__IMTCONN__": {
-                                            "label": "박현욱's Discord connection"
+                                            "label": "My Discord connection"
                                         }
                                     }
                                 },
@@ -1081,7 +1081,7 @@
                                     },
                                     "parameters": {
                                         "__IMTCONN__": {
-                                            "label": "박현욱's Notion Public connection"
+                                            "label": "My Notion Public connection"
                                         }
                                     }
                                 },
@@ -2390,7 +2390,7 @@
                                     },
                                     "parameters": {
                                         "__IMTCONN__": {
-                                            "label": "박현욱's Notion Public connection"
+                                            "label": "My Notion Public connection"
                                         }
                                     }
                                 },
